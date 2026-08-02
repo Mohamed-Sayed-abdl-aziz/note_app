@@ -9,6 +9,13 @@ class NotesApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: Scaffold());
+    return MaterialApp(
+      home: Scaffold(
+        body: Center(
+          child: Text("data", style: TextStyle(color: Colors.deepOrange)),
+        ),
+        appBar: AppBar(),
+      ),
+    );
   }
 }
