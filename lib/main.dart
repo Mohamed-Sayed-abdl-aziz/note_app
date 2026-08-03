@@ -9,6 +9,10 @@ class NotesApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+<<<<<<< HEAD
     return Container();
+=======
+    return Placeholder();
+>>>>>>> feature/core
   }
 }
