@@ -9,6 +9,19 @@ class NotesApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Placeholder();
+    return MaterialApp(
+      initialRoute: HomeScreen.route,
+      routes: {HomeScreen.route: (context) => HomeScreen()},
+    );
+  }
+}
+
+class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
+  static const String route = "HomeScreen";
+
+  @override
+  Widget build(BuildContext context) {
+    return const Placeholder();
   }
 }
