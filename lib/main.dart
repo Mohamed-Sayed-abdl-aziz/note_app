@@ -22,6 +22,22 @@ class HomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return Scaffold(
+      body: Column(
+        children: [
+          Text(
+            "Notes",
+            style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+          ),
+          TextField(
+            decoration: InputDecoration(
+              hintText: "Add a new note",
+              border: OutlineInputBorder(),
+            ),
+          ),
+          ElevatedButton(onPressed: () {}, child: Text("Add")),
+        ],
+      ),
+    );
   }
 }
