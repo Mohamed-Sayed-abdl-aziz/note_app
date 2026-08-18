@@ -7,13 +7,14 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:notes_app/features/home/data/repositories/note_repository_impl.dart';
 
 import 'package:notes_app/main.dart';
 
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {
     // Build our app and trigger a frame.
-    await tester.pumpWidget(const NotesApp());
+    await tester.pumpWidget(NotesApp(repository: NoteRepositoryImpl()));
 
     // Verify that our counter starts at 0.
     expect(find.text('0'), findsOneWidget);
